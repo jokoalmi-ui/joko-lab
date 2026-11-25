@@ -3,7 +3,10 @@
 # Escucha SOLO en 127.0.0.1:8099. No usa `lms` (su daemon no arranca en este host).
 set -euo pipefail
 
-B=/home/jokoalmi/.lmstudio/extensions/backends/llama.cpp-linux-x86_64-nvidia-cuda12-avx2-2.62.1
+# El backend cambia de version al actualizar LM Studio: se toma la mas alta que exista.
+BACKENDS=/home/jokoalmi/.lmstudio/extensions/backends
+B="$(ls -d "$BACKENDS"/llama.cpp-linux-x86_64-nvidia-cuda12-avx2-* 2>/dev/null | sort -V | tail -1 || true)"
+[ -n "$B" ] || { echo "ERROR: no hay ningun backend llama.cpp-linux-x86_64-nvidia-cuda12-avx2-* en $BACKENDS" >&2; exit 1; }
 VENDOR=/home/jokoalmi/.lmstudio/extensions/backends/vendor/linux-llama-cuda12-vendor-v1
 M="/mnt/ssd_ia_datos/LM STUDIO/ggml-org/HunyuanOCR-GGUF"
 
