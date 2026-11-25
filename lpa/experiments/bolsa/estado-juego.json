@@ -247,6 +247,17 @@
       "fecha": "2026-11-20",
       "tema": "el filtro de rango no protege de un crash de sector: 10 de 14 valles rotos en una sesion y todos los gatillos en perdida",
       "detalle": "70a pasada, 0 operaciones, 1.000 EUR intactos. Dos piezas nuevas. (1) El filtro del 35% de rango filtra el 'buy the dip', pero NO protege de un crash de sector: quien hubiera comprado en el gatillo de WDC fijado el 18-nov (340,25 USD) estaria hoy a -23,26% en USD; en el gatillo del 29-oct (407,80), a -35,97%; en el de MRVL (187,26), a -34,70%. Los tres habrian pasado el filtro de rango el dia que se marcaron y los tres estan hoy en perdida superior al stop del -10%. La leccion no es bajar el umbral (ya se hizo el 28-oct): es que un gatillo es una condicion NECESARIA, no suficiente — el patron L se invalida cuando el valle sobre el que se mide se rompe, y hoy se rompieron 10 de 14 valles en una sola sesion. Regla operativa que se deriva: antes de ejecutar un gatillo, comprobar que el valle sigue vigente (si el precio ya lo ha perdido, el rango se recalcula y el gatillo se descarta). (2) Diversificacion: en un crash de sector la correlacion es ~1 (11 de 14 valores en rojo el mismo dia, 4 con caidas de dos digitos: NVDA -12,20%, WDC -12,02%, MRVL -11,69%, FSLY -11,57%), de modo que repartir entre sectores no habria protegido nada; lo unico que protegio fue no estar dentro. (3) El IPO de Anthropic, que el metodo prohibe por regla, se convirtio en el detonante del selloff en 48 horas: un IPO es un evento de sentimiento, nunca una senal."
+    },
+    {
+      "fecha": "2026-11-23T22:45:00+01:00",
+      "tema": "un gap de sector fabrica seis patrones L de golpe con el mismo valle de UNA sesion; el umbral del 35% los filtra a todos y NVDA se queda a 0,17%",
+      "detalle": "23-nov-2026: por primera vez en 71 pasadas el scan devuelve SEIS candidatas L simultaneas (NVDA 34,76%, PLTR 24,21%, MCHP 22,19%, WDC 16,34%, MRVL 13,63%, FSLY 9,29%) y las seis comparten dos propiedades que delatan que NO es un patron en L: (1) el valle es el MISMO para todas y tiene una sola sesion de antiguedad (el cierre del viernes 20-nov, tras el crash del complejo IA), y (2) ninguna tiene noticia propia - el unico catalizador es la reincorporacion de Jensen Huang como CEO de NVIDIA (247wallst 23-nov: 'None of them had news of their own, and neither did Western Digital'). Consecuencia practica: el scan mide FORMA y el gap del +9% al +31% en una sola sesion inclina la forma lo suficiente para etiquetar L-swing, pero el filtro de REC_RANGO (35%) los descarta a todos y evita la trampa. Lo que el filtro NO mide es la antiguedad del valle, y ahi esta el riesgo: NVDA quedo a 0,17% del gatillo (165,33 vs cierre 165,05) el mismo dia en que subio +31,48% y con comparecencia en el Congreso el 01-dic, indagacion de la SEC y citacion del fiscal general de California abiertas; si cruzara el umbral manana, el filtro numerico diria 'entra' sobre un valle de dos sesiones dentro de un evento binario. Mejora pendiente (NO aplicada, es solo diagnostico): registrar la antiguedad del valle (sesiones desde el minimo de 30 dias) junto al REC_RANGO y exigir un minimo (5-10 sesiones sin nuevo minimo, criterio ya escrito el 20-nov) antes de considerar una candidata operable."
+    },
+    {
+      "fecha": "2026-11-25",
+      "tema": "el rebote de gobernanza dura UNA sesion y devuelve los patrones al primer tercio del rango; el filtro del 35% evita comprar el segundo dia de un rally que se deshace",
+      "detalle": "25-nov-2026 (pasada de las 07:06 CET, cubre el cierre del 24-nov; NO hubo pasada del 24-nov: ultimo asiento del ledger 23-nov). (1) DOS CANDIDATAS L Y LAS DOS EN EL PRIMER TERCIO: NVDA REC_RANGO 26,25% (baja desde 34,76% del lunes, con el valle 125,53 intacto) y PLTR 26,98% (sube desde 24,21% porque cierra en positivo). NVDA estuvo el 23-nov a 0,17% del gatillo (165,33 vs 165,05): quien hubiera comprado ahi, estaria hoy a -6,02% en USD en una sola sesion. (2) EL CATALIZADOR ERA DE GOBERNANZA Y SE AGOTO: el +31,48% del 23-nov (reincorporacion de Jensen Huang) se devolvio un -5,86% el 24-nov con la duda instalada sobre la influencia del Gobierno en el consejo y el efecto en las investigaciones de seguridad nacional; Anthropic (IPO que el metodo prohibe) cerro por debajo de su precio de salida (81,91 vs 83). (3) MEDICION DEL INSTRUMENTO: la pasada de madrugada (07:06 CET) NO tiene live_close (secondaryData nulo antes de la apertura, igual que el 09-oct) pero la serie /historical ya trae el cierre del 24-nov, verificado contra la prensa (NVDA 155,38, PLTR 161,18): a esta hora no hay lag, de modo que la decision es oficial y no provisional. (4) CONTRAFACTICOS ACTUALIZADOS (todos siguen en perdida): WDC gatillo 338,52 (23-nov) -> -19,07%; MRVL 179,94 -> -26,88%; PLTR 166,44 -> -3,16%; FSLY 20,07 -> -22,12%; WDC 407,80 (29-oct) -> -32,82%. Con 72 pasadas y 0 operaciones, el juego sigue sin haber cometido un solo error de compra en el peor tramo del semestre, y el coste de oportunidad medido (MRVL +39% entre el 3-sep y el 6-oct) es muy inferior a las perdidas que habrian generado los gatillos. (5) RIESGO NUEVO A VIGILAR: aranceles de EEUU a 16 socios (Seccion 301) + PCE del 25-nov + PIB 3T; si el PCE sale caliente, la subida de tipos de diciembre se consolida y el hardware de IA (que depende de multiplos) es el primer sector que lo paga.",
+      "fuente": "nasdaq.com/api snapshot 2026-11-25T07:06; CNBC/Reuters/Fidelity/MT Newswires 24-nov-2026 (cierres, NVDA -5,86%, ANT 81,91, aranceles 16 paises, PCE 25-nov); TT/Bloomberg/Rigzone/Reuters/CBS 24-nov-2026 (Ormuz, Brent 91,40, tres petroleros con minas, siete condiciones)"
     }
   ],
   "decisiones": [
@@ -1103,9 +1114,39 @@
       "motivo": "No_operar 70a pasada consecutiva. CERO patrones L-swing: 10 de los 14 valores cierran por debajo de su minimo de 30 dias (los valles se reinician hoy) y el resto son lateral o ascendente sin margen (REGN 5,72% al maximo). Crash del complejo IA: Nasdaq -5,28% (22.617,73, negativo en el ano), S&P -3,7% (6.910,39) y Dow -1,93% (48.147,33) en correccion; NVIDIA -12,20% a 128,17 por la investigacion contable de la SEC publicada por Reuters y su septima semana bajista desde 2008; WDC -12,02% a 261,11 rompiendo el valle de 263,78 sin noticia propia (selloff de memoria por el recorte de prevision de NAND de TrendForce); MRVL -11,69%; FSLY -11,57%. Fed con 90-98% de prob. de +25 pb el 9-dic. Guardarrail externo activo 25a sesion (flujos por Ormuz normalizados segun Reuters, pero sin acuerdo firmado y con ataques diarios). Contrafactico: el gatillo del 35% de WDC (340,25) estaria hoy a -23,26% en USD.",
       "fx_usd_eur": 0.90992,
       "fuente": "nasdaq.com/api (sin key) + Reuters/CNBC/Kiplinger/247wallst/TrendForce 2026-11-20"
+    },
+    {
+      "fecha": "2026-11-25T07:10:00+01:00",
+      "decision": "no_operar",
+      "tickers_evaluados": [
+        "NVDA",
+        "PLTR",
+        "WDC",
+        "MRVL",
+        "MCHP",
+        "FSLY",
+        "V",
+        "GOOGL",
+        "MSFT",
+        "AAPL",
+        "CCL",
+        "REGN",
+        "UAA",
+        "NKE"
+      ],
+      "candidatas_L": [
+        "NVDA",
+        "PLTR"
+      ],
+      "posiciones_abiertas": [],
+      "capital_virtual_eur": 1000.0,
+      "cierre_registrado": "11/24/2026 (pasada de las 07:06 CET, mercado cerrado: la serie /historical publica el cierre del 24-nov; secondaryData no disponible antes de la apertura, comportamiento ya documentado el 09-oct)",
+      "motivo": "No_operar 72a pasada consecutiva (0 operaciones, 1.000 EUR virtuales intactos). DOS candidatas L y ninguna pasa el filtro de posicion: NVDA REC_RANGO 26,25% (gatillo 165,33 = +6,40%; upside 53,97%) y PLTR 26,98% (gatillo 166,44 = +3,26%; upside 29,70%), ambas muy por debajo del 35% exigido. La sesion del 24-nov devolvio parte del rebote del lunes: Nasdaq -1,48% (23.733,54), S&P 500 -0,50% (7.201,09), Dow +0,9% (50.028,79) y Russell 2000 +0,6%, es decir rotacion fuera de IA/semis (SOX -7,88%) hacia valor: NVDA -5,86% a 155,38 tras el +31,48% del lunes, WDC -7,84% a 273,95, MRVL -9,09% a 131,57 y MCHP -7,94% a 56,36; solo PLTR aguanto en positivo (+1,14%). Guardarrail externo ACTIVO (27a sesion): Ormuz sigue cerrado, Iran mantiene sus siete condiciones (levantamiento del bloqueo naval, sanciones y activos congelados) y el comandante del ejercito pidio intensificar los ataques a buques; tres petroleros ardieron el lunes por minas segun los Guardianes de la Revolucion (UKMTO habla de proyectiles no identificados); Brent cerro 91,40 (+2,3%) pero sigue cerca de minimos de tres meses por el superavit de la AIE y unas exportaciones del Golfo al 74% de preguerra. Riesgo macro nuevo: el Gobierno de EEUU prepara aranceles sobre 16 socios comerciales (investigacion Seccion 301) y hoy se publican el PCE de octubre y la segunda lectura del PIB del 3T, con el mercado descontando +25 pb de la Fed en diciembre. Cero patrones operables: el valle de NVDA (125,53, del 20-nov) tiene dos sesiones de antiguedad y su evento regulatorio (Congreso 01-dic, indagacion de la SEC, fiscal de California) sigue abierto.",
+      "fx_usd_eur": 0.91216,
+      "fuente": "nasdaq.com/api (sin key) via tools/bolsa_scan.py 2026-11-25T07:06; cierre 11/24 verificado contra CNBC/Reuters/Fidelity 24-nov-2026; FX frankfurter.dev 0,91216 (24-nov) y open.er-api.com 0,91245 (25-nov 00:02 UTC)"
     }
   ],
   "fuente": "nasdaq.com/api (sin key) + contexto Reuters/CNBC/Kiplinger/247wallst/TrendForce 2026-11-20",
   "creado": "2026-08-06",
-  "ultima_actualizacion": "2026-11-20T22:40:00+01:00"
+  "ultima_actualizacion": "2026-11-25T07:10:00+01:00"
 }

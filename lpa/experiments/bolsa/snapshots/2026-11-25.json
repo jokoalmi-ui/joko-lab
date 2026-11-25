@@ -1,0 +1,177 @@
+{
+  "fecha": "2026-11-25T07:06:09",
+  "fuente": "nasdaq.com/api (sin key)",
+  "resultados": {
+    "NVDA": {
+      "last": 155.38,
+      "last_date": "11/24/2026",
+      "high_3m": 239.24,
+      "low_30d": 125.53,
+      "drawdown_pct": -35.05,
+      "recovery_pct": 23.78,
+      "recovery_rango_pct": 26.25,
+      "patron": "L-swing",
+      "ticker": "NVDA",
+      "evitar": false
+    },
+    "V": {
+      "last": 416.78,
+      "last_date": "11/24/2026",
+      "high_3m": 436.57,
+      "low_30d": 400.6,
+      "drawdown_pct": -4.53,
+      "recovery_pct": 4.04,
+      "recovery_rango_pct": 44.98,
+      "patron": "lateral",
+      "ticker": "V",
+      "evitar": false
+    },
+    "GOOGL": {
+      "last": 279.05,
+      "last_date": "11/24/2026",
+      "high_3m": 354.97,
+      "low_30d": 265.29,
+      "drawdown_pct": -21.39,
+      "recovery_pct": 5.19,
+      "recovery_rango_pct": 15.34,
+      "patron": "descendente",
+      "ticker": "GOOGL",
+      "evitar": false
+    },
+    "MSFT": {
+      "last": 496.13,
+      "last_date": "11/24/2026",
+      "high_3m": 555.8,
+      "low_30d": 484.52,
+      "drawdown_pct": -10.74,
+      "recovery_pct": 2.4,
+      "recovery_rango_pct": 16.29,
+      "patron": "lateral",
+      "ticker": "MSFT",
+      "evitar": true
+    },
+    "AAPL": {
+      "last": 354.07,
+      "last_date": "11/24/2026",
+      "high_3m": 356.27,
+      "low_30d": 331.9,
+      "drawdown_pct": -0.62,
+      "recovery_pct": 6.68,
+      "recovery_rango_pct": 90.97,
+      "patron": "lateral",
+      "ticker": "AAPL",
+      "evitar": false
+    },
+    "CCL": {
+      "last": 28.4,
+      "last_date": "11/24/2026",
+      "high_3m": 31.32,
+      "low_30d": 26.59,
+      "drawdown_pct": -9.32,
+      "recovery_pct": 6.81,
+      "recovery_rango_pct": 38.27,
+      "patron": "lateral",
+      "ticker": "CCL",
+      "evitar": false
+    },
+    "WDC": {
+      "last": 273.95,
+      "last_date": "11/24/2026",
+      "high_3m": 482.28,
+      "low_30d": 261.11,
+      "drawdown_pct": -43.2,
+      "recovery_pct": 4.92,
+      "recovery_rango_pct": 5.81,
+      "patron": "descendente",
+      "ticker": "WDC",
+      "evitar": false
+    },
+    "MRVL": {
+      "last": 131.57,
+      "last_date": "11/24/2026",
+      "high_3m": 287.01,
+      "low_30d": 122.28,
+      "drawdown_pct": -54.16,
+      "recovery_pct": 7.6,
+      "recovery_rango_pct": 5.64,
+      "patron": "descendente",
+      "ticker": "MRVL",
+      "evitar": false
+    },
+    "REGN": {
+      "last": 987.09,
+      "last_date": "11/24/2026",
+      "high_3m": 987.09,
+      "low_30d": 813.27,
+      "drawdown_pct": 0.0,
+      "recovery_pct": 21.37,
+      "recovery_rango_pct": 100.0,
+      "patron": "ascendente",
+      "ticker": "REGN",
+      "evitar": false
+    },
+    "PLTR": {
+      "last": 161.18,
+      "last_date": "11/24/2026",
+      "high_3m": 209.05,
+      "low_30d": 143.49,
+      "drawdown_pct": -22.9,
+      "recovery_pct": 12.33,
+      "recovery_rango_pct": 26.98,
+      "patron": "L-swing",
+      "ticker": "PLTR",
+      "evitar": false
+    },
+    "FSLY": {
+      "last": 15.63,
+      "last_date": "11/24/2026",
+      "high_3m": 29.65,
+      "low_30d": 14.91,
+      "drawdown_pct": -47.28,
+      "recovery_pct": 4.83,
+      "recovery_rango_pct": 4.88,
+      "patron": "descendente",
+      "ticker": "FSLY",
+      "evitar": false
+    },
+    "MCHP": {
+      "last": 56.36,
+      "last_date": "11/24/2026",
+      "high_3m": 81.49,
+      "low_30d": 55.44,
+      "drawdown_pct": -30.84,
+      "recovery_pct": 1.66,
+      "recovery_rango_pct": 3.53,
+      "patron": "descendente",
+      "ticker": "MCHP",
+      "evitar": false
+    },
+    "UAA": {
+      "last": 4.71,
+      "last_date": "11/24/2026",
+      "high_3m": 5.77,
+      "low_30d": 4.41,
+      "drawdown_pct": -18.37,
+      "recovery_pct": 6.8,
+      "recovery_rango_pct": 22.06,
+      "patron": "descendente",
+      "ticker": "UAA",
+      "evitar": false
+    },
+    "NKE": {
+      "last": 35.75,
+      "last_date": "11/24/2026",
+      "high_3m": 40.49,
+      "low_30d": 32.92,
+      "drawdown_pct": -11.71,
+      "recovery_pct": 8.6,
+      "recovery_rango_pct": 37.38,
+      "patron": "ascendente",
+      "ticker": "NKE",
+      "evitar": true
+    }
+  },
+  "errores": {
+    "VSCO": "serie insuficiente"
+  }
+}
