@@ -1,0 +1,12 @@
+{
+  "modelo": "flux-2-klein-4b-fp8.safetensors",
+  "clip": "qwen_3_4b_fp4_flux2.safetensors",
+  "vae": "flux2-vae.safetensors",
+  "prompt": "calm still life photograph, warm taupe limewashed wall, pale oak table surface, a soft cognac leather glove lying at the left edge, a small terracotta bowl of golden turmeric powder at the right edge, diffused morning light, low contrast, muted earthy palette, subtle film grain, wide empty middle",
+  "negativo_no_aplicado": "",
+  "seed": 42,
+  "steps": 20,
+  "px": "1024x1024",
+  "segundos": 40.0,
+  "bytes": 1817293
+}

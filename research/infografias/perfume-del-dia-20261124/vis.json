@@ -1,0 +1,18 @@
+{
+ "png": "/home/jokoalmi/joko-lab/research/infografias/perfume-del-dia-20261124/ficha_20261124.png",
+ "figura": "/home/jokoalmi/joko-lab/research/infografias/perfume-del-dia-20261124/lavish_figura.png",
+ "rect": [
+  42,
+  99,
+  319,
+  450
+ ],
+ "fondo_L": 113.13879999999999,
+ "tapon_L": 75.7152,
+ "cuerpo_L": 215.79020000000003,
+ "contraste_tapon": 1.7709324697216788,
+ "contraste_cuerpo": 3.41048477493182,
+ "pct_claros": 7.762452107279693,
+ "min_claros": null,
+ "min_contraste": null
+}

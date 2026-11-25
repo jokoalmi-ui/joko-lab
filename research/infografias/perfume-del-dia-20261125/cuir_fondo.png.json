@@ -1,0 +1,12 @@
+{
+  "modelo": "flux-2-klein-4b-fp8.safetensors",
+  "clip": "qwen_3_4b_fp4_flux2.safetensors",
+  "vae": "flux2-vae.safetensors",
+  "prompt": "analog photograph, close view of a worn cognac full-grain leather satchel strap resting on a dark walnut table, a small stoneware cup of golden turmeric latte steaming beside it, scattered turmeric powder on the wood, warm directional window light from the left, soft long shadows, shallow depth of field, fine film grain, muted earthy palette, empty space in the centre",
+  "negativo_no_aplicado": "",
+  "seed": 42,
+  "steps": 20,
+  "px": "1024x1024",
+  "segundos": 49.1,
+  "bytes": 1830757
+}

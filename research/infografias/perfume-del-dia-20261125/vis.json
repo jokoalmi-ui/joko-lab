@@ -1,0 +1,18 @@
+{
+ "png": "/home/jokoalmi/joko-lab/research/infografias/perfume-del-dia-20261125/ficha_20261125.png",
+ "figura": "/home/jokoalmi/joko-lab/research/infografias/perfume-del-dia-20261125/cuir_figura.png",
+ "rect": [
+  62,
+  99,
+  280,
+  450
+ ],
+ "fondo_L": 113.984,
+ "tapon_L": 15.0722,
+ "cuerpo_L": 229.0,
+ "contraste_tapon": 3.981696130417451,
+ "contraste_cuerpo": 3.819731760268259,
+ "pct_claros": 12.530952380952382,
+ "min_claros": null,
+ "min_contraste": null
+}

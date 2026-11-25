@@ -1,0 +1,580 @@
+{
+ "ok": true,
+ "nodos": 71,
+ "chicos": [],
+ "duros": [],
+ "avisos": [],
+ "resumen_avisos": "ninguno",
+ "alto": null,
+ "desborda": false,
+ "rows": [
+  {
+   "ratio": 10.35,
+   "ratio_px": 10.35,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "Elección",
+   "cls": ""
+  },
+  {
+   "ratio": 10.31,
+   "ratio_px": 10.31,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "del Lab",
+   "cls": ""
+  },
+  {
+   "ratio": 9.74,
+   "ratio_px": 9.74,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "2026",
+   "cls": ""
+  },
+  {
+   "ratio": 8.32,
+   "ratio_px": 8.32,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "Fragrantica · Provenzano lo disputa",
+   "cls": "f"
+  },
+  {
+   "ratio": 8.95,
+   "ratio_px": 8.95,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "eu.clivechristian.com · consultado 22-11",
+   "cls": "f"
+  },
+  {
+   "ratio": 12.62,
+   "ratio_px": 12.62,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "≈1.900 votos · Fragrantica · consultado ",
+   "cls": "r-meta"
+  },
+  {
+   "ratio": 11.42,
+   "ratio_px": 11.42,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "SALIDA",
+   "cls": "[object.SVGAnimatedString]"
+  },
+  {
+   "ratio": 9.1,
+   "ratio_px": 9.1,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "Salida",
+   "cls": "lab"
+  },
+  {
+   "ratio": 8.55,
+   "ratio_px": 8.55,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "ruibarbo, piña y bergamota",
+   "cls": "not"
+  },
+  {
+   "ratio": 3.02,
+   "ratio_px": 3.02,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "CORAZÓN",
+   "cls": "[object.SVGAnimatedString]"
+  },
+  {
+   "ratio": 8.82,
+   "ratio_px": 8.82,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "Corazón",
+   "cls": "lab"
+  },
+  {
+   "ratio": 8.44,
+   "ratio_px": 8.44,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "iris, paprika y jazmín — especiado seco",
+   "cls": "not"
+  },
+  {
+   "ratio": 13.05,
+   "ratio_px": 13.05,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "Fondo",
+   "cls": "lab"
+  },
+  {
+   "ratio": 8.23,
+   "ratio_px": 8.23,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "cedro, canela, musgo de roble, ámbar, ve",
+   "cls": "not"
+  },
+  {
+   "ratio": 9.56,
+   "ratio_px": 9.56,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "Pirámide: Fragrantica + web oficial · co",
+   "cls": "fuente-line"
+  },
+  {
+   "ratio": 4.43,
+   "ratio_px": 4.43,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "FONDO",
+   "cls": "[object.SVGAnimatedString]"
+  },
+  {
+   "ratio": 11.37,
+   "ratio_px": 11.37,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "— clivechristian.com [traducido] + Fragr",
+   "cls": "fuente-line"
+  },
+  {
+   "ratio": 11.99,
+   "ratio_px": 11.99,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "Roja Parfums · 2010",
+   "cls": "alt-casa"
+  },
+  {
+   "ratio": 10.77,
+   "ratio_px": 10.77,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "4,5/5 · Silloria",
+   "cls": "alt-rt"
+  },
+  {
+   "ratio": 5.32,
+   "ratio_px": 5.32,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "85 % match · más cálido y dulce",
+   "cls": "alt-motivo"
+  },
+  {
+   "ratio": 10.31,
+   "ratio_px": 10.31,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "Vertus · 2017",
+   "cls": "alt-casa"
+  },
+  {
+   "ratio": 11.0,
+   "ratio_px": 11.0,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "4,4/5 · Silloria",
+   "cls": "alt-rt"
+  },
+  {
+   "ratio": 5.77,
+   "ratio_px": 5.77,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "75 % match · más resinoso",
+   "cls": "alt-motivo"
+  },
+  {
+   "ratio": 10.91,
+   "ratio_px": 10.91,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "Clive Christian · 2018",
+   "cls": "alt-casa"
+  },
+  {
+   "ratio": 10.53,
+   "ratio_px": 10.53,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "4,33/5 · Silloria",
+   "cls": "alt-rt"
+  },
+  {
+   "ratio": 5.78,
+   "ratio_px": 5.78,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "75 % match · tabaco seco",
+   "cls": "alt-motivo"
+  },
+  {
+   "ratio": 10.03,
+   "ratio_px": 10.03,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "Similitudes: Silloria «reminds me of» + ",
+   "cls": "fuente-line"
+  },
+  {
+   "ratio": 11.13,
+   "ratio_px": 11.13,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "— Foro Basenotes, hilo de X for Men · [t",
+   "cls": "fuente-line"
+  },
+  {
+   "ratio": 12.01,
+   "ratio_px": 12.01,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "cuello y pecho · día fresco y seco · no ",
+   "cls": "donde"
+  },
+  {
+   "ratio": 7.57,
+   "ratio_px": 7.57,
+   "ratio_css": null,
+   "px": 12.0,
+   "t": "fondo: arte generado con ComfyUI · FLUX.",
+   "cls": "nota-fondo"
+  },
+  {
+   "ratio": 8.85,
+   "ratio_px": 8.85,
+   "ratio_css": null,
+   "px": 12.5,
+   "t": "LUNES · 23 NOVIEMBRE 2026",
+   "cls": "fecha-sep"
+  },
+  {
+   "ratio": 12.67,
+   "ratio_px": 12.67,
+   "ratio_css": null,
+   "px": 13.0,
+   "t": "Sprays:",
+   "cls": "sprays"
+  },
+  {
+   "ratio": 12.15,
+   "ratio_px": 12.15,
+   "ratio_css": null,
+   "px": 13.0,
+   "t": "interior ·",
+   "cls": "sprays"
+  },
+  {
+   "ratio": 12.94,
+   "ratio_px": 12.94,
+   "ratio_css": null,
+   "px": 13.0,
+   "t": "exterior",
+   "cls": "sprays"
+  },
+  {
+   "ratio": 9.13,
+   "ratio_px": 9.13,
+   "ratio_css": null,
+   "px": 13.0,
+   "t": "08-18 h:",
+   "cls": "clima"
+  },
+  {
+   "ratio": 8.88,
+   "ratio_px": 8.88,
+   "ratio_css": null,
+   "px": 13.0,
+   "t": "8,8–14,4 °C",
+   "cls": ""
+  },
+  {
+   "ratio": 10.29,
+   "ratio_px": 10.29,
+   "ratio_css": null,
+   "px": 13.0,
+   "t": "· media 12,3 · 0 % lluvia",
+   "cls": "clima"
+  },
+  {
+   "ratio": 12.36,
+   "ratio_px": 12.36,
+   "ratio_css": null,
+   "px": 13.0,
+   "t": "amplitud 6,1 °C · banda fresca · especia",
+   "cls": "clima"
+  },
+  {
+   "ratio": 14.78,
+   "ratio_px": 14.78,
+   "ratio_css": null,
+   "px": 13.5,
+   "t": "Pirámide olfativa — en capas",
+   "cls": "sec-title"
+  },
+  {
+   "ratio": 13.05,
+   "ratio_px": 13.05,
+   "ratio_css": null,
+   "px": 13.5,
+   "t": "Inspiración",
+   "cls": "sec-title"
+  },
+  {
+   "ratio": 12.43,
+   "ratio_px": 12.43,
+   "ratio_css": null,
+   "px": 13.5,
+   "t": "Si te gusta, prueba",
+   "cls": "sec-title"
+  },
+  {
+   "ratio": 13.28,
+   "ratio_px": 13.28,
+   "ratio_css": null,
+   "px": 13.5,
+   "t": "La comunidad dice",
+   "cls": "sec-title"
+  },
+  {
+   "ratio": 7.34,
+   "ratio_px": 8.2,
+   "ratio_css": 7.34,
+   "px": 14.0,
+   "t": "01",
+   "cls": "sec-num"
+  },
+  {
+   "ratio": 7.47,
+   "ratio_px": 8.49,
+   "ratio_css": 7.47,
+   "px": 14.0,
+   "t": "02",
+   "cls": "sec-num"
+  },
+  {
+   "ratio": 7.0,
+   "ratio_px": 7.95,
+   "ratio_css": 7.0,
+   "px": 14.0,
+   "t": "03",
+   "cls": "sec-num"
+  },
+  {
+   "ratio": 10.11,
+   "ratio_px": 11.19,
+   "ratio_css": 10.11,
+   "px": 14.0,
+   "t": "04",
+   "cls": "sec-num"
+  },
+  {
+   "ratio": 10.46,
+   "ratio_px": 10.46,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "Clive Christian",
+   "cls": "casa"
+  },
+  {
+   "ratio": 11.42,
+   "ratio_px": 11.42,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "2001",
+   "cls": ""
+  },
+  {
+   "ratio": 14.25,
+   "ratio_px": 14.25,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "Eau de Parfum (20 %)",
+   "cls": "dh"
+  },
+  {
+   "ratio": 13.82,
+   "ratio_px": 13.82,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "Masculino",
+   "cls": "dh"
+  },
+  {
+   "ratio": 13.84,
+   "ratio_px": 13.84,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "Oriental fougère",
+   "cls": "dh"
+  },
+  {
+   "ratio": 11.14,
+   "ratio_px": 11.14,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "Perfumista:",
+   "cls": "dh"
+  },
+  {
+   "ratio": 14.94,
+   "ratio_px": 14.94,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "Geza Schoen",
+   "cls": ""
+  },
+  {
+   "ratio": 11.75,
+   "ratio_px": 11.75,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "Longevidad",
+   "cls": "dh"
+  },
+  {
+   "ratio": 13.84,
+   "ratio_px": 13.84,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "~10 h",
+   "cls": ""
+  },
+  {
+   "ratio": 13.89,
+   "ratio_px": 13.89,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "Estela",
+   "cls": "dh"
+  },
+  {
+   "ratio": 15.04,
+   "ratio_px": 15.04,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "intensa",
+   "cls": ""
+  },
+  {
+   "ratio": 14.89,
+   "ratio_px": 14.89,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "565 €",
+   "cls": ""
+  },
+  {
+   "ratio": 12.66,
+   "ratio_px": 12.66,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "/ 100 ml",
+   "cls": "dh"
+  },
+  {
+   "ratio": 12.63,
+   "ratio_px": 12.63,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "RUIBARBO · PIÑA · BERGAMOTA",
+   "cls": "[object.SVGAnimatedString]"
+  },
+  {
+   "ratio": 3.99,
+   "ratio_px": 3.99,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "IRIS · PAPRIKA · JASMÍN",
+   "cls": "[object.SVGAnimatedString]"
+  },
+  {
+   "ratio": 7.03,
+   "ratio_px": 7.03,
+   "ratio_css": null,
+   "px": 14.5,
+   "t": "CEDRO · CANELA · MUSGO · ÁMBAR",
+   "cls": "[object.SVGAnimatedString]"
+  },
+  {
+   "ratio": 11.63,
+   "ratio_px": 11.63,
+   "ratio_css": null,
+   "px": 15.0,
+   "t": "Reckless",
+   "cls": "alt-n"
+  },
+  {
+   "ratio": 11.51,
+   "ratio_px": 11.51,
+   "ratio_css": null,
+   "px": 15.0,
+   "t": "Monarch",
+   "cls": "alt-n"
+  },
+  {
+   "ratio": 10.36,
+   "ratio_px": 10.36,
+   "ratio_css": null,
+   "px": 15.0,
+   "t": "X Twist Tabac",
+   "cls": "alt-n"
+  },
+  {
+   "ratio": 9.82,
+   "ratio_px": 9.82,
+   "ratio_css": null,
+   "px": 18.0,
+   "t": "Clive Christian presentó X for Men en 20",
+   "cls": ""
+  },
+  {
+   "ratio": 6.44,
+   "ratio_px": 6.44,
+   "ratio_css": null,
+   "px": 19.0,
+   "t": "“La canela aquí es una lectura más fría ",
+   "cls": ""
+  },
+  {
+   "ratio": 3.7,
+   "ratio_px": 3.7,
+   "ratio_css": null,
+   "px": 22.0,
+   "t": "aguanta hasta la noche",
+   "cls": "caveat-pie"
+  },
+  {
+   "ratio": 4.66,
+   "ratio_px": 4.66,
+   "ratio_css": null,
+   "px": 28.0,
+   "t": "canela fría y musgo de roble",
+   "cls": "sub"
+  },
+  {
+   "ratio": 8.12,
+   "ratio_px": 8.12,
+   "ratio_css": null,
+   "px": 32.0,
+   "t": "4,32",
+   "cls": "r-num"
+  },
+  {
+   "ratio": 12.08,
+   "ratio_px": 12.08,
+   "ratio_css": null,
+   "px": 72.0,
+   "t": "X for Men",
+   "cls": ""
+  }
+ ]
+}

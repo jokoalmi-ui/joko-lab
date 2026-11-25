@@ -1,0 +1,18 @@
+{
+ "png": "/home/jokoalmi/joko-lab/research/infografias/perfume-del-dia-20261123/ficha_20261123.png",
+ "figura": "/home/jokoalmi/joko-lab/research/infografias/perfume-del-dia-20261123/x_for_men_figura.png",
+ "rect": [
+  106,
+  99,
+  192,
+  450
+ ],
+ "fondo_L": 131.5536,
+ "tapon_L": 6.6418,
+ "cuerpo_L": 165.99239999999998,
+ "contraste_tapon": 5.36471384023346,
+ "contraste_cuerpo": 1.5455516453022047,
+ "pct_claros": 2.6296296296296298,
+ "min_claros": null,
+ "min_contraste": null
+}

@@ -1,0 +1,2 @@
+INSERT INTO uso_diario (perfume_id, fecha, clima_temp, clima_desc, animo, ocasion, nota_personal, created_at)
+VALUES (903, '2026-11-24', 10.9, 'ventana 08-18: 10.2-11.5 C sens, media 10.9; dia 11.2-15.7 C; lluvia 50%', 'tranquilo', 'trabajo', 'ficha del día (víspera 23-11 21:xx, cron) · Lavish Boadicea the Victorious · elegido por banda fresca (media 10.9 C) y 112 días sin uso · [VAL: sin respuesta aun | ventana 08-18]', datetime('now'));

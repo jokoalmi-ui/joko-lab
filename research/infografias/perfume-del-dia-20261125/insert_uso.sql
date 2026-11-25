@@ -1,0 +1,2 @@
+INSERT INTO uso_diario (perfume_id, fecha, clima_temp, clima_desc, animo, ocasion, nota_personal, created_at)
+VALUES (1067, '2026-11-25', 7.0, 'ventana 08-18: 4.0-9.6 C sens, media 7.0; dia 9.1-14.7 C; lluvia 73%', 'tranquilo', 'trabajo', 'ficha del día (víspera 24-11 21:32, cron) · Cuir-Curcuma Affinessence · primer uso · elegido por banda fría (media 7.0 C), humedad 72% y 73% lluvia · [VAL: sin respuesta aun | ventana 08-18]', datetime('now'));

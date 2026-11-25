@@ -1,0 +1,12 @@
+{
+  "modelo": "flux-2-klein-4b-fp8.safetensors",
+  "clip": "qwen_3_4b_fp4_flux2.safetensors",
+  "vae": "flux2-vae.safetensors",
+  "prompt": "photorealistic still life background for a perfume bottle, old ivory limestone wall with fine grain, weathered travertine slab in the foreground, warm late afternoon sunlight raking from the left, long soft shadows, visible stone texture, out of focus dark green laurel branches entering from the top right corner, thin dust in the air, empty clean surface at the centre, shallow depth of field, 85mm lens, editorial fragrance photography, natural warm colours",
+  "negativo_no_aplicado": "",
+  "seed": 42,
+  "steps": 20,
+  "px": "1024x1024",
+  "segundos": 42.0,
+  "bytes": 1569409
+}
