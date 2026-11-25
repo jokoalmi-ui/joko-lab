@@ -47,29 +47,50 @@ CANALES_FINANZAS = [
     "invertir_aprendiendo",
 ]
 
+# SEGUIMIENTO (alta 22-nov-2026): canal MIXTO seguridad+IA. Solo interesa la
+# parte de IA/agentes/papers: cuando difunde un paper real lo resume fiel
+# (2611.22299 verificado 22-nov), pero el 14-nov difundio un titulo inexistente
+# ("The End of Harness Engineering", arXiv totalResults 0). Regla: nada de este
+# canal entra al lab sin verificar contra la fuente primaria. Ciberseguridad,
+# CTF y malware = fuera de foco, no se listan.
+CANALES_SEGUIMIENTO = [
+    "0xsojalsec",
+]
+
 # `gauravgoyalai` NO se vigila como fuente de tecnica: banco de referencia de
 # FORMATO para infografias propias (ver skill instagram-monitor).
 
 
 BACKLOG = "/home/jokoalmi/joko-lab/04-operations/backlogs/2026-07-31-backlog.md"
 RESEARCH_DIR = "/home/jokoalmi/joko-lab/research"
+# Pendientes: el registro ADITIVO donde se anota cada post analizado. Sin esta
+# fuente, un post ya fichado en research/ y anotado aqui volvia a salir como
+# "nuevo" (falso positivo medido el 22-nov-2026 con DgAJOeijJH6).
+PENDIENTES = "/home/jokoalmi/joko-lab/04-operations/backlogs/pendientes.md"
 
 
 def shortcodes_analizados() -> set:
-    """Reúne todos los shortcodes de IG mencionados en backlog y research."""
+    """Reúne todos los shortcodes de IG mencionados en backlog, research y pendientes."""
     codes = set()
     # Backlog
     if os.path.exists(BACKLOG):
         with open(BACKLOG, encoding="utf-8") as f:
             content = f.read()
         codes.update(re.findall(r"[A-Za-z0-9_-]{11}", content))
-    # Research (patrón de URL de IG)
+    # Pendientes (registro aditivo del lab)
+    if os.path.exists(PENDIENTES):
+        with open(PENDIENTES, encoding="utf-8") as f:
+            content = f.read()
+        codes.update(re.findall(r"[A-Za-z0-9_-]{11}", content))
+    # Research: URL de IG + shortcode suelto en la cabecera de la ficha
+    # (las fichas citan el canal y el shortcode sin URL completa)
     for fn in os.listdir(RESEARCH_DIR):
         if not fn.endswith(".md"):
             continue
         with open(os.path.join(RESEARCH_DIR, fn), encoding="utf-8") as f:
             content = f.read()
         codes.update(re.findall(r"instagram\.com/(?:p|reel)/([A-Za-z0-9_-]{11})", content))
+        codes.update(re.findall(r"(?<![A-Za-z0-9_-])[A-Z][A-Za-z0-9_-]{10}(?![A-Za-z0-9_-])", content[:2500]))
     return codes
 
 
