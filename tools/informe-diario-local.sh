@@ -124,11 +124,39 @@ fi
 # UN_JUEZ probable (gpt-oss ya cargado para el resumen; GLM no cabe con él).
 # No bloquea: si tarda >45s o no hay juez, anota "omitido" y el informe sale igual.
 JUEZ=$LAB/tools/llm_as_judge.py
-JUEZ_TAG="CALIDAD: omitido"
+# P2 (27-nov-2026): la causa del "omitido" solo iba a stderr y se tiraba (2>/dev/null).
+# Ahora se captura y se escribe en el informe: un "CALIDAD: omitido" sin causa dejaba
+# el gate verde tapando que el juez no habia corrido (23, 24 y 27-nov).
+ERR_JUEZ=$(mktemp)
+JUEZ_TAG="CALIDAD: omitido (juez no ejecutado)"
 if [ -f "$JUEZ" ] && [[ "$RESUMEN" != "(resumen local no disponible"* ]]; then
-    JUEZ_RESULT=$(timeout 45 python3 "$JUEZ" --pregunta "Genera un informe ejecutivo conciso (max 12 lineas) del estado de Joko Lab con estos datos. Destaca: problemas reales, servicios caidos, tendencias. En espanol, directo, sin relleno" --respuesta "$RESUMEN" --contexto "$ESTADO" --json 2>/dev/null || true)
-    JUEZ_TAG=$(echo "$JUEZ_RESULT" | python3 -c "import json,sys; d=json.load(sys.stdin); print('CALIDAD: ' + d.get('veredicto','ERROR') + ' (' + str(d.get('promedio','?')) + ')')" 2>/dev/null || echo "CALIDAD: omitido")
+    JUEZ_RESULT=$(timeout 45 python3 "$JUEZ" --pregunta "Genera un informe ejecutivo conciso (max 12 lineas) del estado de Joko Lab con estos datos. Destaca: problemas reales, servicios caidos, tendencias. En espanol, directo, sin relleno" --respuesta "$RESUMEN" --contexto "$ESTADO" --json 2>"$ERR_JUEZ" || true)
+    JUEZ_TAG=$(JUEZ_JSON="$JUEZ_RESULT" JUEZ_ERR="$ERR_JUEZ" python3 - <<'PY'
+import json, os
+raw = os.environ.get('JUEZ_JSON', '')
+try:
+    d = json.loads(raw) if raw.strip() else None
+except Exception:
+    d = None
+if isinstance(d, dict) and d.get('veredicto'):
+    print('CALIDAD: %s (%s)' % (d.get('veredicto'), d.get('promedio', '?')))
+else:
+    causa = (d.get('detalle') or '') if isinstance(d, dict) else ''
+    if not causa:
+        try:
+            with open(os.environ.get('JUEZ_ERR', ''), encoding='utf-8', errors='ignore') as f:
+                lineas = [l.strip() for l in f if l.strip()]
+            causa = lineas[-1] if lineas else ''
+        except Exception:
+            causa = ''
+    if not causa:
+        causa = 'sin salida del juez (timeout 45 s, script ausente o JSON vacio)'
+    print('CALIDAD: omitido (%s)' % causa[:200].replace('\n', ' '))
+PY
+)
+    [ -n "$JUEZ_TAG" ] || JUEZ_TAG="CALIDAD: omitido (parseo fallido)"
 fi
+rm -f "$ERR_JUEZ"
 
 # ── 3.6. Motor REALMENTE usado (30-oct-2026, respaldo Ollama) ──
 # El router publica en stderr 'MOTOR_USADO=<motor>:<modelo>'. Sin esto la

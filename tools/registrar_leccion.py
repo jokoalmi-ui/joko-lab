@@ -30,15 +30,24 @@ import json, os, shutil, sys
 from datetime import datetime, timezone, timedelta
 
 LEDGER = '/home/jokoalmi/joko-lab/04-operations/metrics/lecciones_ledger.jsonl'
-TZ = timezone(timedelta(hours=2))
+# P4 (27-nov-2026): el TZ fijo +02 sellaba la hora 1 h por delante en invierno
+# (CET = +01; las 4 lecciones del 27-11 salieron a las 15:37 siendo las 14:37).
+# Se usa la zona REAL del host.
+TZ = datetime.now().astimezone().tzinfo
 
 CAMPOS = ['dominio', 'titulo', 'tried', 'causa_raiz', 'fix', 'ref']
 
 
 def _backup():
-    """RULE-008: backup antes de escribir."""
+    """RULE-008: backup antes de escribir.
+
+    P4 (27-nov-2026): el nombre fijo '.bak-20260814' se pisaba en cada escritura,
+    asi que solo sobrevivia el backup de la ultima corrida. Ahora lleva fecha y
+    hora (sigue ignorado por git: .gitignore *.bak-*).
+    """
     if os.path.exists(LEDGER):
-        shutil.copy2(LEDGER, LEDGER + '.bak-20260814')
+        sello = datetime.now(TZ).strftime('%Y%m%d-%H%M%S')
+        shutil.copy2(LEDGER, f'{LEDGER}.bak-{sello}')
 
 
 def _proximo_id():

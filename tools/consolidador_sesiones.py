@@ -163,16 +163,36 @@ def _construir_resumen(hoy, ayer, por_fecha, con_total, con_ayer, origen=None, n
     return lineas
 
 
+def _dia_consolidado(hoy):
+    """Dia que consolida esta corrida (CP-021, 27-nov-2026).
+
+    El delta se NOMBRA con el dia consolidado, no con el dia en que corre: el
+    consumidor (registrar_hel_diario.py:161) lo busca por la fecha consolidada.
+    --fecha YYYY-MM-DD fuerza un dia atrasado (relleno).
+    """
+    if "--fecha" in sys.argv:
+        i = sys.argv.index("--fecha")
+        try:
+            return datetime.strptime(sys.argv[i + 1], "%Y-%m-%d")
+        except (IndexError, ValueError):
+            print("ERROR: --fecha requiere formato YYYY-MM-DD")
+            raise SystemExit(1)
+    return hoy - timedelta(days=1)
+
+
 def main():
     hoy = datetime.now()
-    ayer = hoy - timedelta(days=1)
+    ayer = _dia_consolidado(hoy)
+    dias_export = DIAS_DELTA
+    if "--fecha" in sys.argv:
+        dias_export = max(DIAS_DELTA, (hoy.date() - ayer.date()).days + 1)
 
     SESIONES_DIR.mkdir(parents=True, exist_ok=True)
     hubo_acumulado = ACUMULADO.exists()
 
     # 1. Exportar SOLO el delta (si el acumulado no existe, exportación completa una vez)
     if hubo_acumulado:
-        cmd = ["hermes", "sessions", "export", "--newer-than", f"{DIAS_DELTA}d", str(TMP_DELTA)]
+        cmd = ["hermes", "sessions", "export", "--newer-than", f"{dias_export}d", str(TMP_DELTA)]
     else:
         cmd = ["hermes", "sessions", "export", str(TMP_DELTA)]
     rc, out, err = run(cmd)
@@ -181,7 +201,8 @@ def main():
         return 1
 
     # 2. Guardar el delta del día (ya NO una copia completa de todo el histórico)
-    delta_dia = SESIONES_DIR / f"sesiones-delta-{hoy.strftime('%Y%m%d')}.jsonl"
+    # El nombre lleva el dia CONSOLIDADO (ayer), no el dia de la corrida (CP-021).
+    delta_dia = SESIONES_DIR / f"sesiones-delta-{ayer.strftime('%Y%m%d')}.jsonl"
     try:
         delta_dia.write_bytes(TMP_DELTA.read_bytes())
     except OSError as e:

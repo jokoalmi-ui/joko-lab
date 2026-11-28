@@ -153,7 +153,8 @@ def juzgar(respuesta: str, pregunta: str, contexto: str,
         if not _cargar_bajo_demanda(model, swap=swap):
             print(f"  [juez] {model} no cargado — omitido (VRAM insuficiente o lms load falló)", file=sys.stderr)
             return {"modelo": model, "usado": False,
-                    "error": "no se pudo cargar (probablemente VRAM ocupada por otro modelo)"}
+                    "error": "no se pudo cargar (probablemente VRAM ocupada por otro modelo)",
+                    "motivo": f"{model} no cargado (VRAM ocupada o 'lms load' fallo)"}
         print(f"  [juez] {model} cargado bajo demanda", file=sys.stderr)
     prompt = (_PROMPT_JUEZ
               .replace("{pregunta}", pregunta[:2000])
@@ -190,9 +191,11 @@ def juzgar(respuesta: str, pregunta: str, contexto: str,
                     break
         except Exception as e:
             if intento == max_intentos - 1:
-                return {"modelo": model, "usado": False, "error": str(e)[:120]}
+                return {"modelo": model, "usado": False, "error": str(e)[:120],
+                        "motivo": f"{model}: error de llamada ({str(e)[:80]})"}
     if n_obtenidos == 0:
-        return {"modelo": model, "usado": False, "error": "sin respuesta JSON válida"}
+        return {"modelo": model, "usado": False, "error": "sin respuesta JSON válida",
+                "motivo": f"{model}: sin respuesta JSON valida en {max_intentos} intentos"}
     prom = {d: round(sum(acum[d]) / len(acum[d]), 2) if acum[d] else 5.0
             for d in DIMS}
     promedio = round(sum(prom.values()) / len(DIMS), 2)
@@ -218,7 +221,17 @@ def _promedio(v: dict) -> float:
 def consolidar(j1: dict, j2: dict) -> dict:
     """Fusiona dos veredictos de jueces independientes."""
     if not j1.get("usado") and not j2.get("usado"):
-        return {"estado": "SIN_JUEZ", "detalle": "Ningún juez disponible (LM Studio apagado o sin modelos)."}
+        # P2 (27-nov-2026): la causa del "omitido" viajaba solo a stderr y se
+        # tiraba (2>/dev/null); el informe decia "CALIDAD: omitido" sin motivo.
+        # Ahora la causa viaja en el JSON y el informe puede escribirla.
+        causas = []
+        for j in (j1, j2):
+            m = j.get('motivo') or j.get('error') or 'sin detalle'
+            mod = j.get('modelo') or '?'
+            causas.append(m if m.startswith(str(mod)) else f"{mod}: {m}")
+        return {"estado": "SIN_JUEZ",
+                "detalle": "Ningún juez disponible — " + " | ".join(causas),
+                "motivos": causas}
     jueces = [j for j in (j1, j2) if j.get("usado")]
     if len(jueces) == 1:
         j = jueces[0]
