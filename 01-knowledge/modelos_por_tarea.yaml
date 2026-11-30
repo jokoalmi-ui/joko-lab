@@ -55,10 +55,20 @@
 #   `generacion_imagen` y `transcripcion` declaran los dos casos que antes caían en el bucket
 #   equivocado (una tarea de generación llegaba al VLM por la clave suelta `imagen`).
 
-version: 6
-last_validated: "2026-11-01"
+version: 7
+last_validated: "2026-11-30"
 
 modelos_por_tarea:
+
+  batch:
+    descripcion: "Trabajo de fondo sin nadie mirando: resumen del informe diario, clasificacion, extraccion"
+    modelo: granite-4.1-8b
+    cuando: [batch, batch-json, resumen diario, informe diario, clasifica, extrae, triaje]
+    evidencia: "30-nov-2026: el bucket no existia y `llm-router.sh batch` iba fijo a openai/gpt-oss-20b (11,28 GiB) sobre una A2000 de 12.282 MiB → resumen vacio, router_fallo y GATE_OMITIDO el 30-oct, 02-nov y 30-nov. gemma-4-12b-qat: 7,15 GB en disco, ~8,9 GiB residentes medidos con imagen (01-nov-2026), 7/7 en bateria v2 y 15,4 tok/s en redaccion → cabe entero sin swap."
+    prioridad: fiabilidad
+    max_tokens: 1200
+    alternativas: [granite-4.1-8b, lfm2.5-2.6b]
+
 
   veracidad_critica:
     descripcion: "Hechos/factuales donde alucinar es caro; sin prisa"

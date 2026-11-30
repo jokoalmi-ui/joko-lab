@@ -36,12 +36,19 @@ export PATH
 LM_API="http://localhost:1234/api/v0/chat/completions"
 LM_MODEL="${LM_MODEL:-openai/gpt-oss-20b}"
 
+# Interprete con PyYAML (30-nov-2026): el `python3` del PATH puede ser el venv de
+# Hermes, que NO tiene yaml → _yaml_model devolvia vacio en silencio y el router
+# ignoraba modelos_por_tarea.yaml (bug encontrado en la auditoria del 30-nov).
+# /usr/bin/python3 lo tiene verificado. Override posible por entorno.
+PYBIN="${PYBIN:-/usr/bin/python3}"
+
 # ── Lectura del YAML de decisión (fuente única: 01-knowledge/modelos_por_tarea.yaml) ──
 # $1 = bucket dentro de modelos_por_tarea, o clave de primer nivel (p.ej. respaldo_carga).
 # Imprime el modelo o nada. Cualquier fallo (sin PyYAML, fichero movido) → vacío y el
 # llamante usa su valor por defecto: nunca deja el router mudo.
 _yaml_model() {
-    python3 - "$1" <<'PY' 2>/dev/null || true
+    # Sin 2>/dev/null: si el YAML no se puede leer, el error debe verse (RULE-021).
+    "$PYBIN" - "$1" <<'PY' || true
 import sys
 import yaml
 clave = sys.argv[1]
@@ -419,12 +426,20 @@ case "${1:-}" in
         # porque gpt-oss/R1 razonan antes de responder — con presupuesto corto se queda en el pensamiento)
         # 600 desde 22-ago-2026: batería real mostró informes de hasta ~280 tokens de salida
         # (T1 content 1127 chars) + razonamiento encubierto de gpt-oss; 400 era justo y cortaba.
-        ROUTER_MODO=batch MAX_TOKENS="${MAX_TOKENS:-600}" _llm_local "${2:?Uso: llm-router.sh batch <prompt>}"
+        # Modelo: bucket `batch` del YAML (30-nov-2026). Antes iba fijo a
+        # openai/gpt-oss-20b (11,28 GiB frente a 12.282 MiB de la A2000) y el resumen
+        # del informe diario salia vacio → router_fallo → GATE_OMITIDO
+        # (30-oct, 02-nov, 30-nov-2026). Override puntual: ROUTER_BATCH_MODEL.
+        batch_model="${ROUTER_BATCH_MODEL:-$(_yaml_model batch)}"
+        batch_model="${batch_model:-$LM_MODEL}"
+        ROUTER_MODO=batch LM_MODEL="$batch_model" MAX_TOKENS="${MAX_TOKENS:-600}" _llm_local "${2:?Uso: llm-router.sh batch <prompt>}"
         ;;
     batch-json)
         # Batch con salida JSON estricta — presupuesto corto (JSON real ~30 tokens, batería 22-ago)
         # Respetar MAX_TOKENS externo (antes fijo 300 sin override; JSON largo se cortaba sin remedio)
-        ROUTER_MODO=batch-json MAX_TOKENS="${MAX_TOKENS:-300}" _llm_local "${2:?Uso: llm-router.sh batch-json <prompt>}" \
+        batch_model="${ROUTER_BATCH_MODEL:-$(_yaml_model batch)}"
+        batch_model="${batch_model:-$LM_MODEL}"
+        ROUTER_MODO=batch-json LM_MODEL="$batch_model" MAX_TOKENS="${MAX_TOKENS:-300}" _llm_local "${2:?Uso: llm-router.sh batch-json <prompt>}" \
             "Eres el asistente del lab. Devuelve SOLO JSON valido, sin markdown, sin explicaciones."
         ;;
     vision)
