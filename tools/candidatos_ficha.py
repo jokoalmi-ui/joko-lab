@@ -96,6 +96,10 @@ def main():
     ap.add_argument("--media", type=float, default=None,
                     help="media del pronostico del dia de uso (C)")
     ap.add_argument("--dias-exclusion", type=int, default=60)
+    ap.add_argument("--min-pool", type=int, default=8,
+                    help="tamano minimo del pool estricto (compat=2) para NO admitir "
+                         "adyacentes. Con coleccion grande (321 botellas, 12-12-2026) "
+                         "el pool estricto casi siempre lo supera")
     ap.add_argument("--incluir-fuera", action="store_true",
                     help="listar tambien los bloqueados por temporada")
     ap.add_argument("--json", default=None)
@@ -135,7 +139,7 @@ def main():
             sp = png.stem.replace("perfume_del_dia_v5_", "", 1)
             disco[sp] = max(fd, disco.get(sp, fd))
 
-    eleg, fuera, sin_dato, excl = [], [], [], []
+    eleg, fuera, sin_dato, excl, adyac = [], [], [], [], []
     for p in perf:
         ests = norm_estaciones(p["temporada"])
         c = compat(ests, efectiva)
@@ -163,24 +167,46 @@ def main():
         elif c == 0:
             fuera.append(item)
         elif (item["dias_desde_uso"] is None or item["dias_desde_uso"] >= a.dias_exclusion):
-            eleg.append(item)
+            (eleg if c == 2 else adyac).append(item)
         else:
             excl.append(item)
 
-    eleg.sort(key=lambda x: (-x["compat"], x["dias_desde_uso"] if x["dias_desde_uso"]
-                             is not None else 9999, x["nombre"]))
+    def orden(x):
+        return (-x["compat"], x["dias_desde_uso"] if x["dias_desde_uso"]
+                is not None else 9999, x["nombre"])
+
+    # Con coleccion grande el pool de la MISMA estacion basta: los adyacentes
+    # (compat 1) solo entran si el estricto no llega a --min-pool, y se declara.
+    modo = "estricto"
+    pool = list(eleg)
+    if len(pool) < a.min_pool:
+        modo = "relajado"
+        pool = sorted(eleg + adyac, key=orden)
+    pool.sort(key=orden)
+    adyac.sort(key=orden)
     fuera.sort(key=lambda x: x["nombre"])
 
     print("FECHA %s | estacion efectiva: %s (%s)" % (fecha, efectiva, origen))
-    print("ELEGIBLES %d | bloqueados por temporada %d | en exclusion %d | sin temporada %d"
-          % (len(eleg), len(fuera), len(excl), len(sin_dato)))
-    if not eleg:
+    print("POOL %s: %d con la estacion del dia (compat=2) | adyacentes reservados %d | "
+          "bloqueados %d | en exclusion %d | sin temporada %d"
+          % (modo.upper(), len(eleg), len(adyac), len(fuera), len(excl), len(sin_dato)))
+    if modo == "relajado":
+        print("AVISO RELAJACION: solo %d candidatos de la estacion (min-pool=%d) -> se "
+              "admite la misma mitad del anio; HAY QUE DECLARARLO en la ficha."
+              % (len(eleg), a.min_pool))
+    if not pool:
         print("AVISO: pool vacio -> revisar exclusion o ampliar temporada a mano")
-    print("\n-- top 12 elegibles (compat 2=misma estacion, 1=adyacente):")
-    for p in eleg[:12]:
+    print("\n-- top 12 (2=misma estacion, 1=misma mitad; solo el 2 es pool estricto):")
+    for p in pool[:12]:
         print("  %d %-30s %-14s compat=%s banda=%-6s sin_usar=%s decant=%s"
               % (p["compat"], p["nombre"][:30], (p["casa"] or "")[:14],
                  p["compat"], p["banda"], p["dias_desde_uso"], p["decant"]))
+    if modo == "relajado" and adyac:
+        print("\n-- adyacentes usados en la relajacion (compat=1, hasta %d):" % a.min_pool)
+        for p in adyac[:a.min_pool]:
+            print("  %-30s %-14s declarada=%s sin_usar=%s"
+                  % (p["nombre"][:30], (p["casa"] or "")[:14],
+                     str(p["temporada"])[:24], p["dias_desde_uso"]))
     if a.incluir_fuera:
         print("\n-- BLOQUEADOS por temporada (%d):" % len(fuera))
         for p in fuera:
@@ -191,11 +217,14 @@ def main():
     if a.json:
         Path(a.json).write_text(json.dumps({
             "fecha": a.fecha, "estacion_efectiva": efectiva, "origen": origen,
-            "media": a.media, "elegibles": eleg, "bloqueados_temporada": fuera,
+            "media": a.media, "pool_modo": modo, "min_pool": a.min_pool,
+            "elegibles": pool, "pool_estricto": eleg, "adyacentes_reservados": adyac,
+            "bloqueados_temporada": fuera,
             "excluidos_por_uso": excl, "sin_temporada": sin_dato},
             ensure_ascii=False, indent=1), encoding="utf-8")
         print("\nJSON -> %s" % a.json)
     return 0
 
 
-raise SystemExit(main())
+if __name__ == "__main__":
+    raise SystemExit(main())
