@@ -1,3 +1,8 @@
+---
+title: "EXP-20260916-007 — F1: gate de instrumentación (RESULTADO: PASA)"
+type: EXP
+---
+
 # EXP-20260916-007 — F1: gate de instrumentación (RESULTADO: PASA)
 
 Fecha: **2026-09-16, 15:31 → 15:34:54 CEST**. Autorización del usuario: «Si, a las 2» → aclarado por formulario: *ahora mismo*, y las 3 tareas tal cual.

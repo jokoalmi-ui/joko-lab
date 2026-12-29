@@ -1,3 +1,8 @@
+---
+title: "F1 — Archivo del experimento: coste del contexto fijo del perfil `default`"
+type: EXP
+---
+
 # F1 — Archivo del experimento: coste del contexto fijo del perfil `default`
 
 **Cerrado:** 2026-09-16 23:25 CEST · **Informe de corte:** `04-operations/reports/2026-09-16-f1-coste-contexto-fijo-corte.md`

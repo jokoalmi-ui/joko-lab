@@ -1,3 +1,8 @@
+---
+title: "Análisis — póster «Agentic AI: A Complete Framework» (@ai.data.tech)"
+type: research
+---
+
 # Análisis — póster «Agentic AI: A Complete Framework» (@ai.data.tech)
 
 **VERACIDAD:** [VERIFICADO] — texto de la imagen transcrito del JPEG original (1216×1296, descargado del CDN de Instagram); metadatos leídos de `og:title`/`og:description` y del JSON embebido. El contenido del póster es **una lista de conceptos sin fuente**, no un hallazgo verificado: aquí se archiva como referencia, no como conocimiento validado.

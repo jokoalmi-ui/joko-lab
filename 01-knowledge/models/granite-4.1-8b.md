@@ -1,4 +1,5 @@
 ---
+type: model
 id: granite-4.1-8b
 name: Granite 4.1 8B (IBM)
 version: "4.1"

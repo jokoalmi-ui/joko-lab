@@ -1,3 +1,8 @@
+---
+title: "A/B de dos prompts de calendario de contenido — carrusel @marcosrazzetti vs versión corregida V2"
+type: research
+---
+
 # A/B de dos prompts de calendario de contenido — carrusel @marcosrazzetti vs versión corregida V2
 
 **VERACIDAD:** [ALCANCE INTERNO]

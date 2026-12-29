@@ -1,3 +1,8 @@
+---
+title: "Guion — pieza 9 (CIERRE) · «El mapa de la serie»"
+type: guion-infografia
+---
+
 # Guion — pieza 9 (CIERRE) · «El mapa de la serie»
 
 - **id**: `CIERRE` · **nivel**: 6 (la serie tiene 6 niveles, 0-5: **no es un nivel del curso**, es la pieza que cierra el arco) · **pieza 9 de 9**

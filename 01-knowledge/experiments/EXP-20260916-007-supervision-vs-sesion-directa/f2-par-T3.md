@@ -1,3 +1,8 @@
+---
+title: "EXP-20260916-007 — F2 par T3: sesión directa (A) vs swarm (B)"
+type: EXP
+---
+
 # EXP-20260916-007 — F2 par T3: sesión directa (A) vs swarm (B)
 
 - **Tarea T3** (idéntica en ambos modos): servir un MoE de 22,6 GB (Qwen3.6-35B-A3B Q4_K_M) en una GPU de 12 GB por offload de capas, con fuentes oficiales y cita literal.

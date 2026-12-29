@@ -1,4 +1,5 @@
 ---
+type: model
 id: llama-3.1-instruct-8b
 name: Llama 3.1 Instruct 8B
 version: "3.1"

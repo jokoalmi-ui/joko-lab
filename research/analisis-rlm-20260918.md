@@ -1,3 +1,8 @@
+---
+title: "RLM — Recursive Language Models (análisis de fuente primaria)"
+type: research
+---
+
 # RLM — Recursive Language Models (análisis de fuente primaria)
 **VERACIDAD:** [VERIFICADO]
 

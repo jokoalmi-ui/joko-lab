@@ -1,3 +1,8 @@
+---
+title: "Canal `notfound404.es` — 4 vídeos de YouTube analizados (post-hit vs pre-hit)"
+type: research
+---
+
 # Canal `notfound404.es` — 4 vídeos de YouTube analizados (post-hit vs pre-hit)
 
 Fecha del análisis: 2026-10-09 · Autor del canal: NotFound404 (Baix Penedès) · Canal YT `UCBYcKHnzmc9nkOXCRJ0VZJQ` (`@NOTFOUND404dev`, 218 subs)

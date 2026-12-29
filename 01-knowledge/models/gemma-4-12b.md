@@ -1,4 +1,5 @@
 ---
+type: model
 id: gemma-4-12b-qat
 name: Gemma 4 12B QAT
 version: "4"

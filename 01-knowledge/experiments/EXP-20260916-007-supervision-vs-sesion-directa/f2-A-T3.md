@@ -1,3 +1,8 @@
+---
+title: "EXP-20260916-007 — F2 celda A(T3): servir un MoE de 22,6 GB en 12 GB de VRAM (sesión directa)"
+type: EXP
+---
+
 # EXP-20260916-007 — F2 celda A(T3): servir un MoE de 22,6 GB en 12 GB de VRAM (sesión directa)
 
 - **Fecha**: 2026-09-16, ventana **16:10:44 → 16:12:37 CEST** (1,88 min de reloj).

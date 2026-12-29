@@ -1,3 +1,8 @@
+---
+title: "EXP — GLiNER2.5-base en el triaje de canales (02-nov-2026)"
+type: research
+---
+
 # EXP — GLiNER2.5-base en el triaje de canales (02-nov-2026)
 
 **Estado:** ejecutada. Datos reales, no estimaciones.

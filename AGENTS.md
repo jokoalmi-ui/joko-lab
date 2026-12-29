@@ -1,3 +1,8 @@
+---
+title: "AGENTS.md — instrucciones para agentes que trabajan en joko-lab"
+type: instructions
+---
+
 # AGENTS.md — instrucciones para agentes que trabajan en joko-lab
 
 > **Para quién es esto.** Para CUALQUIER agente de IA que trabaje DENTRO de este repo

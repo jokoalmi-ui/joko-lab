@@ -1,3 +1,8 @@
+---
+title: "Análisis del reel «6 Agentic AI Architectures» (@ai.data.tech) — 2026-09-15"
+type: research
+---
+
 # Análisis del reel «6 Agentic AI Architectures» (@ai.data.tech) — 2026-09-15
 **VERACIDAD:** [VERIFICADO]
 

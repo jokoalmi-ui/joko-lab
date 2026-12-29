@@ -1,3 +1,8 @@
+---
+title: "Análisis — ScaleDown «CDM» y el hueco real: GLiNER2.5 en local"
+type: research
+---
+
 # Análisis — ScaleDown «CDM» y el hueco real: GLiNER2.5 en local
 
 **VERACIDAD:** [VERIFICADO] — cifras de precio, fechas y licencias leídas en fuente primaria o en API; las cifras de rendimiento son **declaraciones del vendedor** o de terceros, y van marcadas como tales.

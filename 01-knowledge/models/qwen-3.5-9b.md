@@ -1,4 +1,5 @@
 ---
+type: model
 id: qwen-3.5-9b
 name: Qwen 3.5 9B
 version: "3.5"

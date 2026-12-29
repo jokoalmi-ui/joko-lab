@@ -1,3 +1,8 @@
+---
+title: "RESULTADOS-F2 · Desglose del contexto dinámico de una sesión Hermes"
+type: EXP
+---
+
 # RESULTADOS-F2 · Desglose del contexto dinámico de una sesión Hermes
 
 Experimento: **F2-contexto-dinamico** (predecesor: F1-contexto-fijo, cerrado 16-sep-2026).

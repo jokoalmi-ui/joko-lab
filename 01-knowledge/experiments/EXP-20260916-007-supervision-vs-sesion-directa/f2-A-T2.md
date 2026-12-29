@@ -1,3 +1,8 @@
+---
+title: "A(T2) — MTP en llama.cpp y LM Studio (celda A: sesión directa)"
+type: EXP
+---
+
 # A(T2) — MTP en llama.cpp y LM Studio (celda A: sesión directa)
 
 - Tarea T2. Iniciada 15:36 CEST. Método: búsqueda web + extracción + verificación local.

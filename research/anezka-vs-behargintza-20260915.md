@@ -1,3 +1,8 @@
+---
+title: "ANEZKA (DEMA) vs BeHargintza (centros municipales) — investigación a fondo"
+type: research
+---
+
 # ANEZKA (DEMA) vs BeHargintza (centros municipales) — investigación a fondo
 **VERACIDAD:** [VERIFICADO]
 Consultado: 2026-09-15 08:11 CEST (todos los datos verificados en fuente el mismo día)

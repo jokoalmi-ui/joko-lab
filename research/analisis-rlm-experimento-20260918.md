@@ -1,3 +1,8 @@
+---
+title: "Experimento RLM-lite — ¿iterar en código bate a recuperar fragmentos?"
+type: research
+---
+
 # Experimento RLM-lite — ¿iterar en código bate a recuperar fragmentos?
 **VERACIDAD:** [ALCANCE INTERNO]
 

@@ -1,4 +1,5 @@
 ---
+type: model
 id: glm-4.6v-flash
 name: GLM 4.6V Flash
 version: "4.6V"

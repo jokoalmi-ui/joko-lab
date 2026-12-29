@@ -1,3 +1,8 @@
+---
+title: "Análisis — post @growthrockstar: «La matriz de programación con IA» (Defhr5-IPXQ)"
+type: research
+---
+
 # Análisis — post @growthrockstar: «La matriz de programación con IA» (Defhr5-IPXQ)
 
 **VERACIDAD:** [ALCANCE INTERNO]

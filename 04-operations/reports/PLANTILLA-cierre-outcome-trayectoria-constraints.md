@@ -1,3 +1,8 @@
+---
+title: "PLANTILLA — Cierre de evaluación con la terna `outcome` + `trayectoria` + `constraints`"
+type: operations
+---
+
 # PLANTILLA — Cierre de evaluación con la terna `outcome` + `trayectoria` + `constraints`
 
 **Origen:** ítem **(B)** de `04-operations/backlogs/pendientes.md` (línea 626; encolado el 04-oct-2026).

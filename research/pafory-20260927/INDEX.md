@@ -1,7 +1,4 @@
----
-title: "Evidencia en crudo — investigación Pafory (27-sep-2026)"
-type: research
----
+<!-- metadatos pre-OKF (conformidad OKF v0.2, 29-dic-2026; frontmatter retirado): title: "Evidencia en crudo — investigación Pafory (27-sep-2026)" · type: research -->
 
 # Evidencia en crudo — investigación Pafory (27-sep-2026)
 

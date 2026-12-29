@@ -1,3 +1,10 @@
+---
+type: lpa
+subtype: incidentes
+status: active
+created: 2026-09-18
+---
+
 # REVISIÓN DE FALLOS — 2026-09-18 (ciclo semanal LPA)
 
 > **Ciclo:** `lpa-revision-incidentes-semanal` (id `05de86a93257`), decisión D0/INC-005 (reactivado el 02-09-2026).

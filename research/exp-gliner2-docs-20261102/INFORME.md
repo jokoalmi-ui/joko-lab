@@ -1,3 +1,8 @@
+---
+title: "EXP 2 — GLiNER2.5 clasificando el tipo de documento del lab (02-nov-2026)"
+type: research
+---
+
 # EXP 2 — GLiNER2.5 clasificando el tipo de documento del lab (02-nov-2026)
 
 **Pregunta:** ¿sirve el modelo en su terreno declarado —texto largo— para clasificar el tipo de documento?

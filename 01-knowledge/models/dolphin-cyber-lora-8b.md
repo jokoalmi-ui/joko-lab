@@ -1,4 +1,5 @@
 ---
+type: model
 id: dolphin-cyber-lora-8b
 name: Dolphin Cyber LoRA 8B
 version: "2.8"

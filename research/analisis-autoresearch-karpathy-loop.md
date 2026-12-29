@@ -1,3 +1,8 @@
+---
+title: "analisis-autoresearch-karpathy-loop"
+type: research
+---
+
 ## 2026-11-07 06:49 - Post de @0xsojalsec: el loop de 3 ficheros de Karpathy (autoresearch)
 **VERACIDAD:** [ALCANCE INTERNO]
 

@@ -1,3 +1,8 @@
+---
+title: "Análisis — TOON (Token-Oriented Object Notation): ¿conviene adoptarlo en el lab?"
+type: research
+---
+
 # Análisis — TOON (Token-Oriented Object Notation): ¿conviene adoptarlo en el lab?
 
 **VERACIDAD:** [ALCANCE INTERNO]

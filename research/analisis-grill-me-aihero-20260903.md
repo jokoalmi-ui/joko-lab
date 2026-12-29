@@ -1,3 +1,8 @@
+---
+title: "Análisis: /grill-me de Matt Pocock (aihero.dev) — ¿útil para el LAB?"
+type: research
+---
+
 # Análisis: /grill-me de Matt Pocock (aihero.dev) — ¿útil para el LAB?
 **VERACIDAD:** [VERIFICADO]
 

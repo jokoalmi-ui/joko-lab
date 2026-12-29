@@ -1,3 +1,8 @@
+---
+title: "EXP-20260916-007 — F2 par T2: sesión directa (A) vs swarm (B)"
+type: EXP
+---
+
 # EXP-20260916-007 — F2 par T2: sesión directa (A) vs swarm (B)
 
 - **Tarea T2** (idéntica en ambos modos): MTP (multi-token prediction) en llama.cpp y en LM Studio: en qué versión/fecha se introdujo, flags exactos de activación, requisitos de versión del motor y límites conocidos, con fuentes oficiales y cita literal.

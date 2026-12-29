@@ -1,3 +1,8 @@
+---
+title: "CANALES-NO-CONFIABLES (RULE-017)"
+type: knowledge
+---
+
 # CANALES-NO-CONFIABLES (RULE-017)
 
 Registro de canales de contenido expulsados del monitor por datos falsos burdos.

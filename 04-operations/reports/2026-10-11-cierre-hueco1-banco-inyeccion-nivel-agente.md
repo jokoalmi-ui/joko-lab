@@ -1,3 +1,8 @@
+---
+title: "Cierre — Hueco 1: inyección a nivel de agente (medida con modelo local real)"
+type: operations
+---
+
 # Cierre — Hueco 1: inyección a nivel de agente (medida con modelo local real)
 
 - **Fecha:** 2026-10-11 (domingo)

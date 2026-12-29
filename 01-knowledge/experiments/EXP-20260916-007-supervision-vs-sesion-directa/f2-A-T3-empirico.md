@@ -1,3 +1,8 @@
+---
+title: "F2 · celda A(T3) — comprobación EMPÍRICA del offload de un MoE de 22,6 GB en 12 GB de VRAM"
+type: EXP
+---
+
 # F2 · celda A(T3) — comprobación EMPÍRICA del offload de un MoE de 22,6 GB en 12 GB de VRAM
 
 **Fecha:** 2026-09-16, 16:29:03–16:35:30 CEST · **Motor:** llama.cpp propio (LM Studio 2.38.0 backend), `llama-server` en `127.0.0.1:8099`

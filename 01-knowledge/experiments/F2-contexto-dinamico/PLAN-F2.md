@@ -1,3 +1,8 @@
+---
+title: "F2 — Coste en tokens del contexto DINÁMICO de una sesión Hermes"
+type: EXP
+---
+
 # F2 — Coste en tokens del contexto DINÁMICO de una sesión Hermes
 
 **Preparado:** 2026-09-26 (noche). **Estado:** PLAN ARCHIVADO — **EJECUTADO** el 26-09 (F2.0/F2.1/F2.2 medidos; resultados en `RESULTADOS-F2.md`, decisión A/B en `F2.3-protocolo.md`).

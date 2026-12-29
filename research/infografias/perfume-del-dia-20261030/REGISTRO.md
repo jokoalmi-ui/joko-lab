@@ -1,3 +1,8 @@
+---
+title: "Ficha 2026-10-30 — APEX (Roja Parfums, id 1003)"
+type: registro-ficha-diaria
+---
+
 # Ficha 2026-10-30 — APEX (Roja Parfums, id 1003)
 
 - **Ventana 08-18 (open-meteo, instrumento `tools/ventana_perfume.py`)**: sensación min 11,5 / **media 15,8** / max 18,5; día 11,2-19,3; amplitud 8,1 (sensación 8,4 → media); humedad 73 %; lluvia 0 %. Banda **templado**, dosis **3 sprays**. Tramos: mañana 14,0 (amaderado) · tarde 17,2 (perfil medio).

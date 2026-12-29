@@ -1,4 +1,5 @@
 ---
+type: model
 id: qwen3-14b
 name: Qwen3 14B
 version: "3"

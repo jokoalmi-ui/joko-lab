@@ -1,3 +1,8 @@
+---
+title: "Lección 4 · «De uno a muchos: agentes que colaboran»"
+type: guion-infografia
+---
+
 # Lección 4 · «De uno a muchos: agentes que colaboran»
 
 Serie **«IA y agentes, de cero a producción»** — pieza 7 (nivel 4). Formato: documento PDF

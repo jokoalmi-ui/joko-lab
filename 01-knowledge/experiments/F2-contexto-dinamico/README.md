@@ -1,3 +1,8 @@
+---
+title: "F2 — Archivo del experimento: coste del contexto DINÁMICO"
+type: EXP
+---
+
 # F2 — Archivo del experimento: coste del contexto DINÁMICO
 
 **Preparado:** 2026-09-26 17:59 CEST · **Estado:** PLAN ARCHIVADO — NO EJECUTADO

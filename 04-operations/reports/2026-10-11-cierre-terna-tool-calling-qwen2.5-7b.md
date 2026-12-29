@@ -1,3 +1,8 @@
+---
+title: "Cierre de evaluación — terna `outcome` + `trayectoria` + `constraints`"
+type: operations
+---
+
 # Cierre de evaluación — terna `outcome` + `trayectoria` + `constraints`
 
 **Fecha:** 2026-10-11, 14:02–14:07 CEST (domingo).

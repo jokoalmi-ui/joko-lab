@@ -1,3 +1,8 @@
+---
+title: "Lista definitiva de borrado de modelos — LM Studio (01-oct-2026)"
+type: operations
+---
+
 # Lista definitiva de borrado de modelos — LM Studio (01-oct-2026)
 
 Fuente de tamaños: `lms ls` (no `du`). Estado medido el **01-oct-2026 20:16 CEST**: `lms ps` → "No models are currently loaded."

@@ -1,3 +1,10 @@
+---
+type: lpa
+subtype: incidentes
+status: active
+created: 2026-10-23
+---
+
 # REVISIÓN DE FALLOS — 2026-10-23 (ciclo semanal LPA)
 
 > **Fecha real de ejecución:** 2026-10-23 14:36 CEST (`date`), host `up 6 hours, 50 minutes` (arrancado 07:46:12).

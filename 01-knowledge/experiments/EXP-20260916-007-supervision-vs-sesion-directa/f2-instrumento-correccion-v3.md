@@ -1,3 +1,8 @@
+---
+title: "EXP-20260916-007 — Corrección del instrumento de calidad (v2 → v3)"
+type: EXP
+---
+
 # EXP-20260916-007 — Corrección del instrumento de calidad (v2 → v3)
 
 - **Fecha**: 2026-09-16. **Motivo**: un claim de B(T3) daba `URL_OK_CITA_NO_ENCONTRADA` pese a estar literalmente en la fuente.

@@ -1,3 +1,8 @@
+---
+title: "Análisis — Curso \"El Nuevo ChatGPT\" (The BIG school) + skills mostradas"
+type: research
+---
+
 # Análisis — Curso "El Nuevo ChatGPT" (The BIG school) + skills mostradas
 **VERACIDAD:** [ALCANCE INTERNO]
 

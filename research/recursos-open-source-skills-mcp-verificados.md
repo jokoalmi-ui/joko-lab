@@ -1,3 +1,8 @@
+---
+title: "Recursos Open-Source Skills + MCP para el lab — verificado 04-sep-2026"
+type: research
+---
+
 # Recursos Open-Source Skills + MCP para el lab — verificado 04-sep-2026
 **VERACIDAD:** [ALCANCE INTERNO]
 

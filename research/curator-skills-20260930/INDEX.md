@@ -1,7 +1,4 @@
----
-title: "Evidencia de la sesión del 30-sep-2026 — triaje de los 4 posts de IG y forense del curador de skills"
-type: research
----
+<!-- metadatos pre-OKF (conformidad OKF v0.2, 29-dic-2026; frontmatter retirado): title: "Evidencia de la sesión del 30-sep-2026 — triaje de los 4 posts de IG y forense del curador de skills" · type: research -->
 
 # Evidencia de la sesión del 30-sep-2026
 

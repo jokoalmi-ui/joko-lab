@@ -1,3 +1,8 @@
+---
+title: "Analisis: Empleate (empleate.gob.es) como fuente para el seguimiento de empleo"
+type: research
+---
+
 # Analisis: Empleate (empleate.gob.es) como fuente para el seguimiento de empleo
 
 Fecha de medicion: 2026-10-14 (sondeo de solo lectura del propio portal, ~09:35-10:00 CEST)

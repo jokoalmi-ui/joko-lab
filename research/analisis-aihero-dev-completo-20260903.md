@@ -1,3 +1,8 @@
+---
+title: "Análisis: aihero.dev (Matt Pocock) — inventario completo de skills y valor para el LAB"
+type: research
+---
+
 # Análisis: aihero.dev (Matt Pocock) — inventario completo de skills y valor para el LAB
 **VERACIDAD:** [VERIFICADO]
 

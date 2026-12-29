@@ -1,3 +1,8 @@
+---
+title: "EXP-20260916-007 — F3 VEREDICTO"
+type: EXP
+---
+
 # EXP-20260916-007 — F3 VEREDICTO
 
 **Experimento**: «Supervisión multiagente (swarm) vs sesión directa» — ¿mejora la calidad verificada lo suficiente para justificar su coste?

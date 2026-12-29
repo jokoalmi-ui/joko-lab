@@ -1,3 +1,8 @@
+---
+title: "Análisis: \"Harnesses That Improve Themselves\" (@0xsojalsec, DgAJOeijJH6)"
+type: research
+---
+
 # Análisis: "Harnesses That Improve Themselves" (@0xsojalsec, DgAJOeijJH6)
 
 Fecha de análisis: 22-nov-2026. Post: 21-nov-2026, @0xsojalsec (Md ismail Sojal), imagen única,

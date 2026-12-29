@@ -1,3 +1,8 @@
+---
+title: "REGISTRO — ficha del día 29-10-2026 (ÔIKB · Santi Burgas)"
+type: registro-ficha-diaria
+---
+
 # REGISTRO — ficha del día 29-10-2026 (ÔIKB · Santi Burgas)
 
 **Estado: la ficha del día es la variante `_b`. NO se envía al canal** (el usuario validó la imagen recibida en el DM: «Registra como del día pero no envies la ficha ya que me vale la imagen que me has enviado»).

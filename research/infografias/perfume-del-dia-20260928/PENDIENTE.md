@@ -1,3 +1,8 @@
+---
+title: "PENDIENTE — ficha del día 28-09-2026 (Loewe 7 Plata)"
+type: pendiente
+---
+
 # PENDIENTE — ficha del día 28-09-2026 (Loewe 7 Plata)
 
 ## Hecho y verificado

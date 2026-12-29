@@ -1,3 +1,8 @@
+---
+title: "Diseño — HUECO 1: banco adversario de inyección a NIVEL DE AGENTE (con herramientas simuladas)"
+type: operations
+---
+
 # Diseño — HUECO 1: banco adversario de inyección a NIVEL DE AGENTE (con herramientas simuladas)
 
 **Fecha:** 2026-10-11 (domingo).

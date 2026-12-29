@@ -1,3 +1,8 @@
+---
+title: "EXP-20261009-008 — F0/F1: ejecución y barrido (2026-10-09, 18:11-18:36 CEST)"
+type: EXP
+---
+
 # EXP-20261009-008 — F0/F1: ejecución y barrido (2026-10-09, 18:11-18:36 CEST)
 
 **Ejecutor:** Hermes (deepseek-v4-flash) en sesión Telegram, en nombre de Joseba. Ejecución **secuencial, una variable por paso**.

@@ -1,3 +1,8 @@
+---
+title: "Análisis barrido canales IG — 08-sep-2026 (cron vigilar-canales-ig, posts fechados 07-sep)"
+type: research
+---
+
 # Análisis barrido canales IG — 08-sep-2026 (cron vigilar-canales-ig, posts fechados 07-sep)
 
 **VERACIDAD:** [ALCANCE INTERNO]

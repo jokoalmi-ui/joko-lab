@@ -1,4 +1,5 @@
 ---
+type: model
 id: deepseek-r1-distill-qwen-14b
 name: DeepSeek R1 Distill Qwen 14B
 version: "1.0"

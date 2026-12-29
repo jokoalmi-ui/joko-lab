@@ -1,3 +1,8 @@
+---
+title: "F1 — Coste en tokens del CONTEXTO FIJO del lab"
+type: EXP
+---
+
 # F1 — Coste en tokens del CONTEXTO FIJO del lab
 
 **Preparado:** 2026-09-16 (noche). **Estado:** PREPARADO, NO EJECUTADO.

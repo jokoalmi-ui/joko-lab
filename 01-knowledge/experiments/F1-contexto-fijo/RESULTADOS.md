@@ -1,3 +1,8 @@
+---
+title: "F1 — Coste en tokens del contexto fijo (perfil default)"
+type: EXP
+---
+
 # F1 — Coste en tokens del contexto fijo (perfil default)
 
 - Instrumento A (bloques): `usage.prompt_tokens` de LM Studio · `openai/gpt-oss-20b` · `127.0.0.1:1234/v1`

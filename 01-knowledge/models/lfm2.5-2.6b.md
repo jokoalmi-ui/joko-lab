@@ -1,4 +1,5 @@
 ---
+type: model
 id: lfm2.5-2.6b
 name: Liquid LFM 2.5 2.6B
 version: "2.5"

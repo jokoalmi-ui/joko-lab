@@ -1,3 +1,8 @@
+---
+title: "Lección 5 · «Producción: fiabilidad, coste y límites»"
+type: guion-infografia
+---
+
 # Lección 5 · «Producción: fiabilidad, coste y límites»
 
 Serie **«IA y agentes, de cero a producción»** — pieza 8 (nivel 5, **última del plan de

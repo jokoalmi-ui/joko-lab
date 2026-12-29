@@ -1,3 +1,11 @@
+---
+title: "Instrumento `consumo-electrico` — medidor solo-lectura de consumo eléctrico"
+type: instrument
+subtype: instrument
+status: index
+tags: [instrument]
+---
+
 # Instrumento `consumo-electrico` — medidor solo-lectura de consumo eléctrico
 
 **Versión:** v0.1 — 2026-10-11 CEST.

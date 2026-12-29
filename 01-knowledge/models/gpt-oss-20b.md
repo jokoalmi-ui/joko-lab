@@ -1,4 +1,5 @@
 ---
+type: model
 id: openai-gpt-oss-20b
 name: OpenAI gpt-oss-20b (MXFP4)
 version: "1.0"

@@ -1,4 +1,5 @@
 ---
+type: model
 id: gemma-4-e4b
 name: Gemma 4 E4B
 version: "4"

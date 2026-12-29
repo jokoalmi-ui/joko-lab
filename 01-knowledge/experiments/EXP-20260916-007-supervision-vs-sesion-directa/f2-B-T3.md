@@ -1,3 +1,8 @@
+---
+title: "EXP-20260916-007 — F2 celda B(T3): servir un MoE de 22,6 GB en 12 GB de VRAM (swarm)"
+type: EXP
+---
+
 # EXP-20260916-007 — F2 celda B(T3): servir un MoE de 22,6 GB en 12 GB de VRAM (swarm)
 
 - **Fecha**: 2026-09-16, ventana **16:13 → 16:31 CEST** (18 min de reloj).

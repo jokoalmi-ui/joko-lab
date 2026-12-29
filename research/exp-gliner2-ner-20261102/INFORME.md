@@ -1,3 +1,8 @@
+---
+title: "EXP 3 — GLiNER2.5 extrayendo entidades de textos reales del lab (02-nov-2026)"
+type: research
+---
+
 # EXP 3 — GLiNER2.5 extrayendo entidades de textos reales del lab (02-nov-2026)
 
 **Pregunta:** en su terreno declarado (extracción de entidades sobre texto largo), ¿aporta algo?

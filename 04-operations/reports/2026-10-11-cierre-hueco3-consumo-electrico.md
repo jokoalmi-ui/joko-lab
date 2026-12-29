@@ -1,3 +1,8 @@
+---
+title: "Cierre — HUECO 3: consumo eléctrico del lab (medido)"
+type: operations
+---
+
 # Cierre — HUECO 3: consumo eléctrico del lab (medido)
 
 **Fecha:** 2026-10-11 (domingo), ventanas 14:10:25 · 14:13:36 · 14:16:08 · 14:17:52 CEST.

@@ -1,3 +1,8 @@
+---
+title: "EXP-20261009-008 — F3: veredicto"
+type: EXP
+---
+
 # EXP-20261009-008 — F3: veredicto
 
 **Fecha:** 2026-10-09 (viernes), 18:36 CEST. **Datos:** `f1-resultados.md` (11 celdas, `/tmp/exp008/cells.jsonl`).

@@ -1,3 +1,8 @@
+---
+title: "EXP-20260916-007 — F0: contrato de medida y gate de instrumentación"
+type: EXP
+---
+
 # EXP-20260916-007 — F0: contrato de medida y gate de instrumentación
 
 - **Fecha F0**: 2026-09-16, 15:2x CEST (autorización del usuario: «Si, a las 2» → aclarado por formulario: *ahora mismo*; y las 3 tareas de prueba *tal cual*).

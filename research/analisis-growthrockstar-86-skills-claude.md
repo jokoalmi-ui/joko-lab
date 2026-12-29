@@ -1,3 +1,8 @@
+---
+title: "Análisis — post @growthrockstar: «86 skills de Claude» (Dd1jGUxlMF5)"
+type: research
+---
+
 # Análisis — post @growthrockstar: «86 skills de Claude» (Dd1jGUxlMF5)
 
 **VERACIDAD:** [ALCANCE INTERNO]

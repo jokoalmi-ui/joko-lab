@@ -1,3 +1,8 @@
+---
+title: "EXP-20260916-007 — F2 par T1: sesión directa (A) vs swarm (B)"
+type: EXP
+---
+
 # EXP-20260916-007 — F2 par T1: sesión directa (A) vs swarm (B)
 
 - **Tarea T1** (idéntica en ambos modos): precios y límites oficiales vigentes de la API DeepSeek.

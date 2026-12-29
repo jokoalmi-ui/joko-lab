@@ -1,3 +1,8 @@
+---
+title: "¿Puede el Joko Lab usar RSI (recursive self-improvement)?"
+type: research
+---
+
 # ¿Puede el Joko Lab usar RSI (recursive self-improvement)?
 **VERACIDAD:** [VERIFICADO]
 

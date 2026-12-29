@@ -1,3 +1,8 @@
+---
+title: "Análisis: \"MCPs para LLM muy pequeños\" (Nichonauta — Context 7 + Playwright)"
+type: research
+---
+
 # Análisis: "MCPs para LLM muy pequeños" (Nichonauta — Context 7 + Playwright)
 **VERACIDAD:** [VERIFICADO]
 

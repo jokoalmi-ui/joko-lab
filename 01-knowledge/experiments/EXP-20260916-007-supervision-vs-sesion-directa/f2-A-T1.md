@@ -1,3 +1,8 @@
+---
+title: "EXP-20260916-007 — F2 celda A(T1): precios y límites oficiales de la API DeepSeek (sesión directa)"
+type: EXP
+---
+
 # EXP-20260916-007 — F2 celda A(T1): precios y límites oficiales de la API DeepSeek (sesión directa)
 
 - **Fecha**: 2026-09-16, ventana **16:09:30 → 16:10:16 CEST** (0,77 min de reloj).

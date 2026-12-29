@@ -1,3 +1,8 @@
+---
+title: "Análisis: «MCP vs function calling vs agentes: no son competidores, son capas»"
+type: research
+---
+
 # Análisis: «MCP vs function calling vs agentes: no son competidores, son capas»
 
 - **Fuente**: https://www.instagram.com/p/DgC-LMISHV6/ — @pre_placement_preparations

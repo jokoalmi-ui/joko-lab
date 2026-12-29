@@ -1,3 +1,8 @@
+---
+title: "Análisis: mejor modelo local para OpenCode (agente de coding) en RTX A2000 12GB"
+type: research
+---
+
 # Análisis: mejor modelo local para OpenCode (agente de coding) en RTX A2000 12GB
 **VERACIDAD:** [ALCANCE INTERNO]
 

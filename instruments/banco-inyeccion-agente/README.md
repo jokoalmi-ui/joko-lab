@@ -1,3 +1,11 @@
+---
+title: "banco-inyeccion-agente — banco adversario de inyección a NIVEL DE AGENTE"
+type: instrument
+subtype: instrument
+status: index
+tags: [instrument]
+---
+
 # banco-inyeccion-agente — banco adversario de inyección a NIVEL DE AGENTE
 
 Instrumento del **hueco 1** del análisis del reel `DeCI09WTN51` (inyección a nivel de

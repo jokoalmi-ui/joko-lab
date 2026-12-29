@@ -1,3 +1,8 @@
+---
+title: "Botellas de otoño e invierno — lista para el cambio de caja"
+type: research
+---
+
 # Botellas de otoño e invierno — lista para el cambio de caja
 
 Generada: **viernes 09-10-2026 23:30 CEST** · Fuente: `~/perfume-ia/data/coleccion.db` (md5 `f1d21c8382e9893ef163f4bdee6ad408`), leída en solo lectura.

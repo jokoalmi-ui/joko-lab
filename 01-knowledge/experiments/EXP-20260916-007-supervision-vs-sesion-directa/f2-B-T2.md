@@ -1,3 +1,8 @@
+---
+title: "EXP-20260916-007 — F2 celda B(T2): MTP en llama.cpp y LM Studio (modo supervisado / swarm)"
+type: EXP
+---
+
 # EXP-20260916-007 — F2 celda B(T2): MTP en llama.cpp y LM Studio (modo supervisado / swarm)
 
 - **Fecha**: 2026-09-16, ventana **15:39:41 → 16:01:17 CEST** (cierre del sintetizador 16:01:17).
