@@ -7,6 +7,7 @@ Métricas vigiladas:
 - Procesos con >500 MB en swap (residuos de memoria)
 - RAM disponible (umbral aviso <1.5 GB, alerta <0.8 GB)
 - Uptime (aviso >48 h, alerta >72 h)
+- GPU: nvidia-smi responde y da datos (fallo o cuelgue = alerta)
 
 Salida: SILENCIO si todo OK (patrón watchdog).
         Mensaje claro si algo supera umbral (se entrega a Telegram).
@@ -15,6 +16,7 @@ Uso: python3 watchdog_salud_sistema.py
 """
 import os
 import re
+import subprocess
 from datetime import datetime
 
 AVISO_SWAP = 80
@@ -24,6 +26,7 @@ ALERTA_RAM = 0.8
 AVISO_UPTIME_H = 48
 ALERTA_UPTIME_H = 72
 SWAP_PROCESO_MB = 500  # aviso si un proceso usa más de esto en swap
+TIMEOUT_GPU_S = 20  # nvidia-smi cuelga con NVML bloqueada (suspend) -> alerta
 
 def leer_uptime_horas():
     try:
@@ -129,6 +132,34 @@ def _check_swap_procesos(swap_procs: list) -> str | None:
     return (f"🟠 SWAP PROCESO: {top[2]} (PID {top[1]}) usa {top[0]} MB en swap"
             + (f" +{len(swap_procs)-1} más" if len(swap_procs) > 1 else ""))
 
+def _check_gpu() -> str | None:
+    """GPU operativa = nvidia-smi responde con datos (rc=0) dentro del timeout.
+
+    Dos fallos distintos (no confundirlos):
+    - rc=124/timeout -> NVML colgada (típico tras suspend): el módulo vive pero
+      nvidia-smi no vuelve; remedio = reinicio (del usuario).
+    - rc!=0 -> driver ausente para el kernel en marcha (p.ej. kernel nuevo
+      instalado por unattended-upgrade con el módulo nvidia retenido).
+    """
+    try:
+        r = subprocess.run(
+            ["nvidia-smi", "--query-gpu=name,memory.used,memory.total,temperature.gpu",
+             "--format=csv,noheader,nounits"],
+            capture_output=True, text=True, timeout=TIMEOUT_GPU_S)
+    except FileNotFoundError:
+        return "🔴 GPU: nvidia-smi no está en el PATH"
+    except subprocess.TimeoutExpired:
+        return (f"🔴 GPU: nvidia-smi no respondió en {TIMEOUT_GPU_S}s — NVML colgada "
+                "(¿tras suspend?); reinicio recomendado")
+    if r.returncode != 0:
+        err = (r.stderr or r.stdout or "").strip().splitlines()
+        detalle = err[0][:120] if err else "sin salida"
+        return (f"🔴 GPU: nvidia-smi rc={r.returncode} en kernel {os.uname().release} "
+                f"({detalle}) — driver nvidia no operativo; "
+                "comprobar `modinfo nvidia` / linux-modules-nvidia-*-$(uname -r)")
+    return None
+
+
 def main():
     uptime_h = leer_uptime_horas()
     usado_swap, total_swap, pct_swap = leer_swap()
@@ -144,6 +175,7 @@ def main():
         _check_ram(ram_libre),
         _check_zombies(zombies),
         _check_swap_procesos(swap_procs),
+        _check_gpu(),
     ]
     problemas = [p for p in problemas if p]
 
@@ -157,6 +189,8 @@ def main():
     for p in problemas:
         print(p)
     print()
+    if any(x.startswith("🔴 GPU") for x in problemas):
+        print("💡 GPU: si es NVML colgada o driver ausente, el reinicio/instalación es del usuario.")
     if pct_swap >= ALERTA_SWAP or uptime_h >= ALERTA_UPTIME_H or ram_libre <= ALERTA_RAM:
         print("💡 Acción recomendada: reiniciar el PC cuando puedas (limpia swap y residuos).")
 
